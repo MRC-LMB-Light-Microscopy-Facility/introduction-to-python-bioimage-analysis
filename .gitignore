@@ -1,6 +1,5 @@
 data/*
 *.csv
-*.svg
 *.eps
 *.pdf
 .DS_Store
@@ -8,6 +7,4 @@ data/*
 .pytest_cache
 __pycache__
 .vscode
-# pixi environments
-.pixi/*
-!.pixi/config.toml
+.venv
