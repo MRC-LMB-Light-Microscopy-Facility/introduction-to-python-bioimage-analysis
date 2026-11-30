@@ -1,7 +1,7 @@
 # Introduction to Python Bioimage analysis
 
-[![Binder](https://mybinder.org/badge_logo.svg)](https://github.com/MRC-LMB-Light-Microscopy-Facility/introduction-to-python-bioimage-analysis/HEAD)
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://github.com/MRC-LMB-Light-Microscopy-Facility/introduction-to-python-bioimage-analysis/HEAD)
+[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/MRC-LMB-Light-Microscopy-Facility/introduction-to-python-bioimage-analysis/tree/wip26/HEAD)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/MRC-LMB-Light-Microscopy-Facility/introduction-to-python-bioimage-analysis/HEAD)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20428659.svg)](https://doi.org/10.5281/zenodo.20428659)
 
 This course introduces light microscopy image analysis using Python and Jupyter notebooks through a practical, problem-solving approach. It demonstrates how to extract quantitative data from microscopy images using modern, open-source Python packages.
