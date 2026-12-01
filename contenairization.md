@@ -1,6 +1,6 @@
 ### Running with Docker or Podman (with GPU Support)
 
-The container image includes CUDA-enabled PyTorch (CUDA 12.4) to accelerate `Cellpose` and deep learning tasks.
+The container image includes CUDA-enabled PyTorch (CUDA 12.4) to accelerate `Cellpose`.
 
 **Using Podman:**
 ```bash
