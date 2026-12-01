@@ -37,23 +37,22 @@ We remove concepts that are not used to solve a problem (Gaussian blur, etc.) to
 
 We test on second day the concept learned on the first day.
 
-## Revise computing infrastructure
+## Revise computing infrastructure ✅
 We want participants to be able to work autonomously in a reproducible environment in the analysis room.
 
 1. [ ] write container file using uv and pyproject.toml corresponding with the required packages.
 
 ## Support Material (slide, handout)
 We want to be more efficient at explaining concepts or providing reference notes in the handout.
-1. [ ] write an introduction to Jupyter notebooks/VS Code and containers
-1. [ ] add a few words about Python
+1.  ✅ write an introduction to Jupyter notebooks/VS Code and containers
+1.  ✅ add a few words about Python
 1. [ ] write intro to image processing concepts
-1. [ ] write problem description
-1. [ ] update README.md to match the file
+1. [✅] write problem description
+1. [✅] update README.md to match the file
 
 ## Refine problems list ✅
 
 The current problem list is
-
 
 ### Peroxisome
 **Type:** guided exercise
