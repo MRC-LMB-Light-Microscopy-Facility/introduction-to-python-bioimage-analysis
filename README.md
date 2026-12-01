@@ -29,8 +29,13 @@ Download, [Visual Code](https://code.visualstudio.com/download) and git.
 Clone the repository and follow one of the following method to create an environment:
 
 ### Using UV
+On windows or linux with a GPU:
 ```bash
-uv sync --extra cu126
+uv sync --extra cu126 # or --extra cu130
+```
+On macOS or using only CPU:
+```bash
+uv sync
 ```
 
 ### Using conda
