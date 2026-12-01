@@ -37,27 +37,3 @@ On macOS or using only CPU:
 ```bash
 uv sync
 ```
-
-### Using conda
-
-Install first [miniconda](https://docs.anaconda.com/free/miniconda/miniconda-install/). On Windows, install miniconda in a folder without spaces in the path (e.g. `C:\Software\`).
-
-
-On Windows with cuda support:
-```bash
-conda env create -f envs/environment-windows-gpu.yml
-conda activate imaging-python-course
-```
-
-On MacOS:
-```bash
-conda env create -f envs/environment-macos.yml
-conda activate imaging-python-course
-```
-
-On Linux with cuda support:
-```bash
-conda env create -f envs/environment-linux-gpu.yml
-conda activate imaging-python-course
-```
-
